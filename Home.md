@@ -1,0 +1,6 @@
+Welcome to the clicol wiki!
+
+CLICOL is a tool to make boring monochrome CLI (Command Line Interface) output colorized therefore easier to read.
+
+Currently the tool can be used on unix like jump boxes where python and pexpect packages are available.
+The tool and this documentation page is under development...
