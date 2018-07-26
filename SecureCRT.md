@@ -7,6 +7,17 @@ Currently ANSI colors are developed for PuTTY color settings, but SecureCRT can 
 
 ![securecrt-ansicolors]( https://github.com/realvitya/clicol/blob/master/example/securecrt-ansicolors.PNG?raw=true )
 
+Here is a snippet from configuration file which you can use to match **PuTTY** default color settings and setup a nice looking colorset:<br>
+(Edit your session file located in C:\Users{YOURUSER}\AppData\Roaming\VanDyke\Config\Sessions\)
+> D:"ANSI Color"=00000001<br>
+> D:"Color Scheme Overrides Ansi Color"=00000000<br>
+> S:"Emulation"=Linux<br>
+> S:"Default SCS"=B<br>
+> D:"Use Global ANSI Colors"=00000000<br>
+> B:"ANSI Color RGB"=00000040<br>
+> &nbsp;&nbsp;00 00 00 00 bb 00 00 00 00 bb 00 00 bb bb 00 00 00 00 bb 00 bb 00 bb 00 00 bb bb 00 bb bb bb 00<br>
+> &nbsp;&nbsp;55 55 55 00 ff 55 55 00 55 ff 55 00 ff ff 55 00 55 55 ff 00 ff 55 ff 00 55 ff ff 00 ff ff ff 00
+
 It is also possible to copy the text with coloring:
 
 ![securecrt-copycolor]( https://github.com/realvitya/clicol/blob/master/example/securecrt-copycolor.PNG?raw=true )
